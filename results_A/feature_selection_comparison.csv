@@ -1,0 +1,16 @@
+model,feature_selection,macro_F1,balanced_acc,accuracy
+DT,none,0.367,0.3802,0.401
+DT,filter_MI,0.3397,0.3506,0.3727
+DT,embedded_L1,0.3678,0.3765,0.4071
+DT,embedded_RF,0.356,0.3695,0.3717
+DT,wrapper_RFE,0.353,0.3692,0.3859
+XGB,none,0.3582,0.36,0.399
+XGB,filter_MI,0.3459,0.3529,0.4081
+XGB,embedded_L1,0.3582,0.3598,0.3939
+XGB,embedded_RF,0.3702,0.3713,0.4111
+XGB,wrapper_RFE,0.3663,0.3673,0.4071
+RF,none,0.3867,0.389,0.4333
+RF,filter_MI,0.3641,0.3647,0.4051
+RF,embedded_L1,0.3764,0.3778,0.4232
+RF,embedded_RF,0.4013,0.4048,0.4444
+RF,wrapper_RFE,0.3663,0.3684,0.399

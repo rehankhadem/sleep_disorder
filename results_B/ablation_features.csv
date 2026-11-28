@@ -1,0 +1,4 @@
+feature set,n_features,model,f1_macro,balanced_acc,recall_high,pr_auc,roc_auc
+All 14 features,14,XGB,0.633,0.625,0.273,0.35,0.806
+Without Q7-Q10 (habits + stress),10,XGB,0.608,0.598,0.221,0.298,0.821
+Only Q7-Q10 (consequences),4,XGB,0.57,0.572,0.176,0.243,0.843
